@@ -3,7 +3,6 @@ import type { AtcReport } from "./atc-report";
 
 export const ATC_REPORT_ENDPOINT = formsConfig.atcReport.endpoint;
 export const ATC_REPORT_PAGE_HISTORY = formsConfig.atcReport.pageHistory;
-export const COMMON_POSITIONS = formsConfig.atcReport.commonPositions;
 export const PORTAL_LINKS = formsConfig.links;
 
 const entries = formsConfig.atcReport.entries;

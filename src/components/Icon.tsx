@@ -10,7 +10,8 @@ export type IconName =
   | "star"
   | "chevron"
   | "clock"
-  | "globe";
+  | "globe"
+  | "bookmark";
 
 const paths: Record<IconName, React.ReactNode> = {
   arrow: <path d="M4 12h15M13 6l6 6-6 6" />,
@@ -48,6 +49,9 @@ const paths: Record<IconName, React.ReactNode> = {
       <circle cx="12" cy="12" r="9" />
       <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
     </>
+  ),
+  bookmark: (
+    <path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1Z" />
   ),
 };
 

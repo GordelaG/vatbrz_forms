@@ -147,34 +147,148 @@
   font-weight: 600;
   text-transform: uppercase;
 }
-.chips {
+.identityBar {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius-control);
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.identityRow {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0 22px;
+  align-items: center;
+  gap: 12px;
 }
-.chips button {
+.identityButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
   border: 1.5px solid var(--line);
   background: var(--surface);
-  color: var(--sub);
-  border-radius: var(--radius-sm);
-  padding: 7px 11px;
-  font: 600 11.5px var(--font-mono);
-  min-height: 34px;
+  color: var(--fg);
+  font-family: var(--font-body), "Ubuntu Sans", sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
   cursor: pointer;
   transition:
     border-color 160ms ease,
     background-color 160ms ease,
-    color 160ms ease,
-    transform 160ms ease;
+    color 160ms ease;
 }
-.chips button:active {
-  transform: scale(0.97);
+.identityButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
-.chips button[aria-pressed="true"] {
-  border-color: var(--accent);
-  color: var(--accent);
+.identityButton:focus-visible,
+.identityClearButton:focus-visible {
+  outline: 3px solid #fedf00;
+  outline-offset: 2px;
+}
+.identitySavedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--green-wash);
+  color: var(--hl);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.identityClearButton {
+  border: 0;
+  background: none;
+  padding: 4px 6px;
+  color: var(--sub);
+  font-family: var(--font-body), "Ubuntu Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.identityHint {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--sub);
+}
+.positionField {
+  position: relative;
+}
+.controllerFields {
+  margin-top: 20px;
+}
+.positionDropdown {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 30;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-control);
+  box-shadow: var(--shadow-popover);
+  max-height: 272px;
+  overflow-y: auto;
+}
+.positionOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.positionOptionActive {
   background: var(--chip);
+}
+.positionOptionMain {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.positionCallsign {
+  font: 700 13.5px var(--font-mono);
+  color: var(--fg);
+}
+.positionOptionActive .positionCallsign {
+  color: var(--accent);
+}
+.positionName {
+  font-size: 12px;
+  color: var(--sub);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.positionFreq {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  font: 600 11px var(--font-mono);
+  color: var(--sub);
+}
+.positionOptionActive .positionFreq {
+  background: var(--surface);
+  border-color: rgba(1, 14, 219, 0.25);
+  color: var(--accent);
 }
 .timeBlock {
   padding: 20px;
@@ -366,6 +480,15 @@
   font-weight: 600;
   font-size: 13px;
 }
+.ratingValue {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.ratingEmoji {
+  font-size: 16px;
+  line-height: 1;
+}
 .progressText {
   display: flex;
   justify-content: space-between;
@@ -518,10 +641,13 @@
   font-size: 13px;
 }
 @media (hover: hover) and (pointer: fine) {
-  .chips button:not([aria-pressed="true"]):hover {
+  .identityButton:not(:disabled):hover {
     border-color: var(--accent);
     background: var(--chip);
-    color: var(--fg);
+    color: var(--accent);
+  }
+  .identityClearButton:hover {
+    color: var(--danger);
   }
   .rating:hover > span {
     border-color: var(--accent);

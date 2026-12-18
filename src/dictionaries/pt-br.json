@@ -38,7 +38,7 @@
     "titles": {
       "sent": "Reporte enviado",
       "review": "Confira seu reporte",
-      "details": "Conte como foi seu voo"
+      "details": "Conte como foi sua experiência"
     },
     "steps": {
       "sent": "Enviado",
@@ -93,10 +93,15 @@
       "namePlaceholder": "Nome e sobrenome",
       "emailLabel": "Seu e-mail",
       "emailPlaceholder": "voce@exemplo.com",
+      "saveIdentityButton": "Salvar dados para o próximo reporte",
+      "updateIdentityButton": "Atualizar dados salvos",
+      "identitySavedLabel": "Dados salvos neste navegador",
+      "clearIdentityButton": "Apagar",
+      "identityPrivacyHint": "Salvo apenas no seu navegador. Nenhum dado fica armazenado em nossos servidores.",
       "section2Title": "O atendimento ATC",
       "section2Hint": "Informe a posição que você deseja avaliar e quando ocorreu o atendimento.",
       "positionLabel": "Posição de controle",
-      "commonPositionsAria": "Posições frequentes",
+      "positionSuggestionsAria": "Sugestões de posições ATC",
       "controllerNameLabel": "Nome do controlador",
       "controllerCidLabel": "CID do controlador",
       "timeReference": "Referência de horário: UTC / Zulu",
@@ -128,7 +133,7 @@
         "Relate os fatos com clareza e respeito.",
         "Reconheça também as boas experiências."
       ],
-      "privacyNote": "Seu relato será destinado à equipe responsável pelo treinamento ATC. Seus dados não ficam salvos neste navegador ao sair da página.",
+      "privacyNote": "Seu relato será destinado à equipe responsável pelo treinamento ATC. Sua identificação só fica salva neste navegador se você optar por salvá-la.",
       "contactLink": "Precisa falar com a equipe?"
     },
     "errors": {

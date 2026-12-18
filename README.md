@@ -6,10 +6,11 @@ Sistema estático (SSG) independente para os formulários oficiais da divisão b
 
 ## Configuração do formulário
 
-O destino do Google Forms, os IDs dos campos (`entry.*`), as posições ATC de atalho e os links externos ficam centralizados em [`forms.config.json`](forms.config.json) na raiz do repositório.
+O destino do Google Forms, os IDs dos campos (`entry.*`), `pageHistory` e os links externos ficam centralizados em [`forms.config.json`](forms.config.json), e o catálogo oficial de posições ATC (extraído dos sector files EuroScope da VATBRZ) fica em [`atc-positions.json`](atc-positions.json) na raiz do repositório.
 
 - O envio é feito diretamente pelo navegador em um único `POST` (`mode: "no-cors"`, timeout de 15 s, sem reenvio automático) após etapa obrigatória de revisão.
-- A suíte de testes unitários valida todos os campos e o mapeamento com `fetch` mockado e nunca envia registros reais.
+- Os dados de identificação (CID, nome e e-mail) só ficam salvos no navegador do usuário (`localStorage`) se ele clicar em salvar — nada é armazenado em servidor.
+- A suíte de testes unitários valida todos os campos, posições ATC, armazenamento local e o mapeamento com `fetch` mockado, nunca enviando registros reais.
 
 ## Idiomas e detecção automática (Brasil vs. exterior)
 

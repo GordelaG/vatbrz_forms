@@ -1,0 +1,1557 @@
+[
+  {
+    "callsign": "SBAC_R_TWR",
+    "name": "Radio Aracati",
+    "freq": "131.250"
+  },
+  {
+    "callsign": "SBAE_R_TWR",
+    "name": "Radio Arealva",
+    "freq": "126.600"
+  },
+  {
+    "callsign": "SBAF_GND",
+    "name": "Solo Afonsos",
+    "freq": "121.850"
+  },
+  {
+    "callsign": "SBAF_R_TWR",
+    "name": "Radio Afonsos",
+    "freq": "118.900"
+  },
+  {
+    "callsign": "SBAN_GND",
+    "name": "Solo Anapolis",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBAN_TWR",
+    "name": "Torre Anapolis",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBAO_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.500"
+  },
+  {
+    "callsign": "SBAO_N_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.025"
+  },
+  {
+    "callsign": "SBAO_NE_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.075"
+  },
+  {
+    "callsign": "SBAO_NW_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.275"
+  },
+  {
+    "callsign": "SBAO_S_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.125"
+  },
+  {
+    "callsign": "SBAO_SE_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.325"
+  },
+  {
+    "callsign": "SBAO_SW_FSS",
+    "name": "Centro Atlantico",
+    "freq": "133.450"
+  },
+  {
+    "callsign": "SBAQ_R_TWR",
+    "name": "Radio Araraquara",
+    "freq": "125.925"
+  },
+  {
+    "callsign": "SBAR_TWR",
+    "name": "Torre Aracaju",
+    "freq": "118.800"
+  },
+  {
+    "callsign": "SBAT_R_TWR",
+    "name": "Radio Floresta",
+    "freq": "126.600"
+  },
+  {
+    "callsign": "SBAU_R_TWR",
+    "name": "Radio Aracatuba",
+    "freq": "130.600"
+  },
+  {
+    "callsign": "SBAX_R_TWR",
+    "name": "Radio Araxa",
+    "freq": "130.350"
+  },
+  {
+    "callsign": "SBAZ_C_CTR",
+    "name": "Centro Amazonico",
+    "freq": "134.250"
+  },
+  {
+    "callsign": "SBAZ_CE_CTR",
+    "name": "Centro Amazonico",
+    "freq": "123.650"
+  },
+  {
+    "callsign": "SBAZ_CTR",
+    "name": "Centro Amazonico",
+    "freq": "134.700"
+  },
+  {
+    "callsign": "SBAZ_CW_CTR",
+    "name": "Centro Amazonico",
+    "freq": "124.750"
+  },
+  {
+    "callsign": "SBAZ_E_CTR",
+    "name": "Centro Amazonico",
+    "freq": "125.750"
+  },
+  {
+    "callsign": "SBAZ_W_CTR",
+    "name": "Centro Amazonico",
+    "freq": "132.300"
+  },
+  {
+    "callsign": "SBBE_GND",
+    "name": "Solo Belem",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBBE_TWR",
+    "name": "Torre Belem",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBBG_R_TWR",
+    "name": "Radio Bage",
+    "freq": "125.850"
+  },
+  {
+    "callsign": "SBBH_GND",
+    "name": "Solo Belo Horizonte",
+    "freq": "121.600"
+  },
+  {
+    "callsign": "SBBH_TWR",
+    "name": "Torre Belo Horizonte",
+    "freq": "118.000"
+  },
+  {
+    "callsign": "SBBI_GND",
+    "name": "Solo Bacacheri",
+    "freq": "121.800"
+  },
+  {
+    "callsign": "SBBI_TWR",
+    "name": "Torre Bacacheri",
+    "freq": "118.900"
+  },
+  {
+    "callsign": "SBBP_R_TWR",
+    "name": "Radio Braganca Paulista",
+    "freq": "125.700"
+  },
+  {
+    "callsign": "SBBQ_R_TWR",
+    "name": "Radio Barbacena",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBBR_DEL",
+    "name": "Trafego Brasilia",
+    "freq": "121.000"
+  },
+  {
+    "callsign": "SBBR_GND",
+    "name": "Solo Brasilia",
+    "freq": "121.800"
+  },
+  {
+    "callsign": "SBBR_N_TWR",
+    "name": "Torre Brasilia",
+    "freq": "118.450"
+  },
+  {
+    "callsign": "SBBR_S_TWR",
+    "name": "Torre Brasilia",
+    "freq": "118.750"
+  },
+  {
+    "callsign": "SBBR_TWR",
+    "name": "Torre Brasilia",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBBS_CTR",
+    "name": "Centro Brasilia",
+    "freq": "134.000"
+  },
+  {
+    "callsign": "SBBS_E_CTR",
+    "name": "Centro Brasilia",
+    "freq": "124.800"
+  },
+  {
+    "callsign": "SBBS_N_CTR",
+    "name": "Centro Brasilia",
+    "freq": "124.700"
+  },
+  {
+    "callsign": "SBBS_NE_CTR",
+    "name": "Centro Brasilia",
+    "freq": "125.550"
+  },
+  {
+    "callsign": "SBBS_NS_CTR",
+    "name": "Centro Brasilia",
+    "freq": "133.750"
+  },
+  {
+    "callsign": "SBBS_S_CTR",
+    "name": "Centro Brasilia",
+    "freq": "126.800"
+  },
+  {
+    "callsign": "SBBS_SE_CTR",
+    "name": "Centro Brasilia",
+    "freq": "128.050"
+  },
+  {
+    "callsign": "SBBU_R_TWR",
+    "name": "Radio Bauru",
+    "freq": "121.300"
+  },
+  {
+    "callsign": "SBBV_TWR",
+    "name": "Torre Boa Vista",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBBW_R_TWR",
+    "name": "Radio Garcas",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBCA_R_TWR",
+    "name": "Radio Cascavel",
+    "freq": "131.850"
+  },
+  {
+    "callsign": "SBCB_R_TWR",
+    "name": "Radio Cabo Frio",
+    "freq": "132.150"
+  },
+  {
+    "callsign": "SBCC_R_TWR",
+    "name": "Radio Cachimbo",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBCF_DEL",
+    "name": "Trafego Confins",
+    "freq": "121.000"
+  },
+  {
+    "callsign": "SBCF_GND",
+    "name": "Solo Confins",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBCF_TWR",
+    "name": "Torre Confins",
+    "freq": "118.200"
+  },
+  {
+    "callsign": "SBCG_GND",
+    "name": "Solo Campo Grande",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBCG_TWR",
+    "name": "Torre Campo Grande",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBCH_R_TWR",
+    "name": "Radio Chapeco",
+    "freq": "130.850"
+  },
+  {
+    "callsign": "SBCJ_R_TWR",
+    "name": "Radio Carajas",
+    "freq": "131.700"
+  },
+  {
+    "callsign": "SBCN_R_TWR",
+    "name": "Radio Caldas",
+    "freq": "130.050"
+  },
+  {
+    "callsign": "SBCO_GND",
+    "name": "Solo Canoas",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBCO_TWR",
+    "name": "Torre Canoas",
+    "freq": "118.500"
+  },
+  {
+    "callsign": "SBCP_R_TWR",
+    "name": "Radio Campos",
+    "freq": "125.700"
+  },
+  {
+    "callsign": "SBCR_R_TWR",
+    "name": "Radio Corumba",
+    "freq": "119.500"
+  },
+  {
+    "callsign": "SBCT_DEL",
+    "name": "Trafego Curitiba",
+    "freq": "119.300"
+  },
+  {
+    "callsign": "SBCT_GND",
+    "name": "Solo Curitiba",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBCT_TWR",
+    "name": "Torre Curitiba",
+    "freq": "118.150"
+  },
+  {
+    "callsign": "SBCW_C_CTR",
+    "name": "Centro Curitiba",
+    "freq": "132.800"
+  },
+  {
+    "callsign": "SBCW_CE_CTR",
+    "name": "Centro Curitiba",
+    "freq": "124.400"
+  },
+  {
+    "callsign": "SBCW_CS_CTR",
+    "name": "Centro Curitiba",
+    "freq": "127.500"
+  },
+  {
+    "callsign": "SBCW_CSE_CTR",
+    "name": "Centro Curitiba",
+    "freq": "135.850"
+  },
+  {
+    "callsign": "SBCW_CSW_CTR",
+    "name": "Centro Curitiba",
+    "freq": "125.800"
+  },
+  {
+    "callsign": "SBCW_CTR",
+    "name": "Centro Curitiba",
+    "freq": "135.000"
+  },
+  {
+    "callsign": "SBCW_CW_CTR",
+    "name": "Centro Curitiba",
+    "freq": "128.350"
+  },
+  {
+    "callsign": "SBCW_CWE_CTR",
+    "name": "Centro Curitiba",
+    "freq": "125.075"
+  },
+  {
+    "callsign": "SBCW_E_CTR",
+    "name": "Centro Curitiba",
+    "freq": "124.000"
+  },
+  {
+    "callsign": "SBCW_S_CTR",
+    "name": "Centro Curitiba",
+    "freq": "126.750"
+  },
+  {
+    "callsign": "SBCW_SE_CTR",
+    "name": "Centro Curitiba",
+    "freq": "127.050"
+  },
+  {
+    "callsign": "SBCW_SW_CTR",
+    "name": "Centro Curitiba",
+    "freq": "133.800"
+  },
+  {
+    "callsign": "SBCW_W_CTR",
+    "name": "Centro Curitiba",
+    "freq": "124.275"
+  },
+  {
+    "callsign": "SBCX_R_TWR",
+    "name": "Radio Caxias",
+    "freq": "131.600"
+  },
+  {
+    "callsign": "SBCY_GND",
+    "name": "Solo Cuiaba",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBCY_TWR",
+    "name": "Torre Cuiaba",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBCZ_R_TWR",
+    "name": "Radio Cruzeiro do Sul",
+    "freq": "125.700"
+  },
+  {
+    "callsign": "SBDB_R_TWR",
+    "name": "Radio Bonito",
+    "freq": "130.600"
+  },
+  {
+    "callsign": "SBDN_TWR",
+    "name": "Torre Prudente",
+    "freq": "118.450"
+  },
+  {
+    "callsign": "SBDO_R_TWR",
+    "name": "Radio Dourados",
+    "freq": "130.100"
+  },
+  {
+    "callsign": "SBEG_GND",
+    "name": "Solo Eduardo Gomes",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBEG_TWR",
+    "name": "Torre Eduardo Gomes",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBES_APP",
+    "name": "Controle Aldeia",
+    "freq": "119.450"
+  },
+  {
+    "callsign": "SBES_GND",
+    "name": "Solo Aldeia",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBES_TWR",
+    "name": "Torre Aldeia",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBFI_TWR",
+    "name": "Torre Cataratas",
+    "freq": "118.800"
+  },
+  {
+    "callsign": "SBFL_GND",
+    "name": "Solo Florianopolis",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBFL_TWR",
+    "name": "Torre Florianopolis",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBFN_R_TWR",
+    "name": "Radio Noronha",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBFS_R_TWR",
+    "name": "Radio Sao Tome",
+    "freq": "131.300"
+  },
+  {
+    "callsign": "SBFZ_GND",
+    "name": "Solo Fortaleza",
+    "freq": "121.950"
+  },
+  {
+    "callsign": "SBFZ_TWR",
+    "name": "Torre Fortaleza",
+    "freq": "129.000"
+  },
+  {
+    "callsign": "SBGL_DEL",
+    "name": "Trafego Galeao",
+    "freq": "121.000"
+  },
+  {
+    "callsign": "SBGL_F_APP",
+    "name": "Controle Rio",
+    "freq": "128.900"
+  },
+  {
+    "callsign": "SBGL_GND",
+    "name": "Solo Galeao",
+    "freq": "121.650"
+  },
+  {
+    "callsign": "SBGL_RMP",
+    "name": "Patio Galeao",
+    "freq": "121.950"
+  },
+  {
+    "callsign": "SBGL_TWR",
+    "name": "Torre Galeao",
+    "freq": "118.200"
+  },
+  {
+    "callsign": "SBGM_R_TWR",
+    "name": "Radio Guajara-Mirim",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBGO_DEL",
+    "name": "Trafego Goiania",
+    "freq": "121.050"
+  },
+  {
+    "callsign": "SBGO_GND",
+    "name": "Solo Goiania",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBGO_TWR",
+    "name": "Torre Goiania",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBGP_R_TWR",
+    "name": "Radio Gaviao",
+    "freq": "118.950"
+  },
+  {
+    "callsign": "SBGR_DEL",
+    "name": "Trafego Guarulhos",
+    "freq": "121.000"
+  },
+  {
+    "callsign": "SBGR_F_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "129.750"
+  },
+  {
+    "callsign": "SBGR_GND",
+    "name": "Solo Guarulhos",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBGR_TWR",
+    "name": "Torre Guarulhos",
+    "freq": "132.750"
+  },
+  {
+    "callsign": "SBGV_R_TWR",
+    "name": "Radio Valadares",
+    "freq": "132.050"
+  },
+  {
+    "callsign": "SBGW_APP",
+    "name": "Controle Guara",
+    "freq": "120.150"
+  },
+  {
+    "callsign": "SBGW_TWR",
+    "name": "Torre Guara",
+    "freq": "118.150"
+  },
+  {
+    "callsign": "SBHT_R_TWR",
+    "name": "Radio Altamira",
+    "freq": "125.850"
+  },
+  {
+    "callsign": "SBIH_R_TWR",
+    "name": "Radio Itaituba",
+    "freq": "125.500"
+  },
+  {
+    "callsign": "SBIL_R_TWR",
+    "name": "Radio Ilheus",
+    "freq": "120.100"
+  },
+  {
+    "callsign": "SBIP_R_TWR",
+    "name": "Radio Usiminas",
+    "freq": "130.000"
+  },
+  {
+    "callsign": "SBIT_R_TWR",
+    "name": "Radio Itumbiara",
+    "freq": "130.300"
+  },
+  {
+    "callsign": "SBIZ_R_TWR",
+    "name": "Radio Imperatriz",
+    "freq": "125.650"
+  },
+  {
+    "callsign": "SBJA_R_TWR",
+    "name": "Radio Jaguaruna",
+    "freq": "130.700"
+  },
+  {
+    "callsign": "SBJD_GND",
+    "name": "Solo Jundiai",
+    "freq": "121.650"
+  },
+  {
+    "callsign": "SBJD_TWR",
+    "name": "Torre Jundiai",
+    "freq": "118.750"
+  },
+  {
+    "callsign": "SBJE_R_TWR",
+    "name": "Radio Jericoacoara",
+    "freq": "131.050"
+  },
+  {
+    "callsign": "SBJH_R_TWR",
+    "name": "Radio Catarina",
+    "freq": "131.800"
+  },
+  {
+    "callsign": "SBJI_R_TWR",
+    "name": "Radio Ji Parana",
+    "freq": "131.750"
+  },
+  {
+    "callsign": "SBJP_TWR",
+    "name": "Torre Joao Pessoa",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBJR_GND",
+    "name": "Solo Jacarepagua",
+    "freq": "121.600"
+  },
+  {
+    "callsign": "SBJR_TWR",
+    "name": "Torre Jacarepagua",
+    "freq": "118.400"
+  },
+  {
+    "callsign": "SBJU_R_TWR",
+    "name": "Radio Juazeiro",
+    "freq": "131.750"
+  },
+  {
+    "callsign": "SBJV_R_TWR",
+    "name": "Radio Joinvile",
+    "freq": "118.000"
+  },
+  {
+    "callsign": "SBKG_R_TWR",
+    "name": "Radio Campina Grande",
+    "freq": "125.500"
+  },
+  {
+    "callsign": "SBKP_DEL",
+    "name": "Trafego Campinas",
+    "freq": "121.100"
+  },
+  {
+    "callsign": "SBKP_F_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "119.250"
+  },
+  {
+    "callsign": "SBKP_GND",
+    "name": "Solo Campinas",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBKP_TWR",
+    "name": "Torre Campinas",
+    "freq": "118.250"
+  },
+  {
+    "callsign": "SBLO_TWR",
+    "name": "Torre Londrina",
+    "freq": "118.400"
+  },
+  {
+    "callsign": "SBLS_R_TWR",
+    "name": "Radio Lagoa Santa",
+    "freq": "122.850"
+  },
+  {
+    "callsign": "SBMA_R_TWR",
+    "name": "Radio Maraba",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBME_TWR",
+    "name": "Torre Macae",
+    "freq": "118.450"
+  },
+  {
+    "callsign": "SBMG_TWR",
+    "name": "Torre Maringa",
+    "freq": "118.750"
+  },
+  {
+    "callsign": "SBMI_R_TWR",
+    "name": "Radio Marica",
+    "freq": "131.800"
+  },
+  {
+    "callsign": "SBMK_R_TWR",
+    "name": "Radio Montes Claros",
+    "freq": "131.700"
+  },
+  {
+    "callsign": "SBML_R_TWR",
+    "name": "Radio Marília",
+    "freq": "130.450"
+  },
+  {
+    "callsign": "SBMN_TWR",
+    "name": "Torre Ponta Pelada",
+    "freq": "118.600"
+  },
+  {
+    "callsign": "SBMO_TWR",
+    "name": "Torre Maceio",
+    "freq": "118.250"
+  },
+  {
+    "callsign": "SBMQ_TWR",
+    "name": "Torre Macapa",
+    "freq": "118.000"
+  },
+  {
+    "callsign": "SBMS_R_TWR",
+    "name": "Radio Mossoro",
+    "freq": "125.800"
+  },
+  {
+    "callsign": "SBMT_DEL",
+    "name": "Trafego Marte",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBMT_GND",
+    "name": "Solo Marte",
+    "freq": "121.600"
+  },
+  {
+    "callsign": "SBMT_TWR",
+    "name": "Torre Marte",
+    "freq": "133.350"
+  },
+  {
+    "callsign": "SBNF_TWR",
+    "name": "Torre Navegantes",
+    "freq": "118.200"
+  },
+  {
+    "callsign": "SBNM_R_TWR",
+    "name": "Radio Santo Angelo",
+    "freq": "131.650"
+  },
+  {
+    "callsign": "SBNT_GND",
+    "name": "Solo Natal",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBNT_TWR",
+    "name": "Torre Natal",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBNV_R_TWR",
+    "name": "Radio Ana",
+    "freq": "131.050"
+  },
+  {
+    "callsign": "SBOI_R_TWR",
+    "name": "Radio Oiapoque",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBPA_DEL",
+    "name": "Trafego Palegre",
+    "freq": "122.150"
+  },
+  {
+    "callsign": "SBPA_GND",
+    "name": "Solo Palegre",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBPA_TWR",
+    "name": "Torre Palegre",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBPB_R_TWR",
+    "name": "Radio Parnaiba",
+    "freq": "126.600"
+  },
+  {
+    "callsign": "SBPF_R_TWR",
+    "name": "Radio Passo Fundo",
+    "freq": "131.250"
+  },
+  {
+    "callsign": "SBPG_R_TWR",
+    "name": "Radio Ponta Grossa",
+    "freq": "128.100"
+  },
+  {
+    "callsign": "SBPJ_TWR",
+    "name": "Torre Palmas",
+    "freq": "118.000"
+  },
+  {
+    "callsign": "SBPK_R_TWR",
+    "name": "Radio Pelotas",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBPL_R_TWR",
+    "name": "Radio Petrolina",
+    "freq": "125.700"
+  },
+  {
+    "callsign": "SBPO_R_TWR",
+    "name": "Radio Pato Branco",
+    "freq": "130.800"
+  },
+  {
+    "callsign": "SBPP_R_TWR",
+    "name": "Radio Pora",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBPS_TWR",
+    "name": "Torre Porto Seguro",
+    "freq": "118.850"
+  },
+  {
+    "callsign": "SBPV_TWR",
+    "name": "Torre Porto Velho",
+    "freq": "118.200"
+  },
+  {
+    "callsign": "SBPW_R_TWR",
+    "name": "Radio Acu",
+    "freq": "130.700"
+  },
+  {
+    "callsign": "SBRB_TWR",
+    "name": "Torre Rio Branco",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBRD_R_TWR",
+    "name": "Radio Rondonopolis",
+    "freq": "130.700"
+  },
+  {
+    "callsign": "SBRE_CTR",
+    "name": "Centro Recife",
+    "freq": "125.400"
+  },
+  {
+    "callsign": "SBRE_N_CTR",
+    "name": "Centro Recife",
+    "freq": "134.800"
+  },
+  {
+    "callsign": "SBRE_NS_CTR",
+    "name": "Centro Recife",
+    "freq": "125.150"
+  },
+  {
+    "callsign": "SBRE_NW_CTR",
+    "name": "Centro Recife",
+    "freq": "126.100"
+  },
+  {
+    "callsign": "SBRE_S_CTR",
+    "name": "Centro Recife",
+    "freq": "125.100"
+  },
+  {
+    "callsign": "SBRE_SW_CTR",
+    "name": "Centro Recife",
+    "freq": "124.250"
+  },
+  {
+    "callsign": "SBRE_W_CTR",
+    "name": "Centro Recife",
+    "freq": "124.550"
+  },
+  {
+    "callsign": "SBRF_DEL",
+    "name": "Trafego Recife",
+    "freq": "118.900"
+  },
+  {
+    "callsign": "SBRF_GND",
+    "name": "Solo Recife",
+    "freq": "121.850"
+  },
+  {
+    "callsign": "SBRF_TWR",
+    "name": "Torre Recife",
+    "freq": "118.350"
+  },
+  {
+    "callsign": "SBRJ_DEL",
+    "name": "Trafego Rio",
+    "freq": "121.050"
+  },
+  {
+    "callsign": "SBRJ_F_APP",
+    "name": "Controle Rio",
+    "freq": "120.750"
+  },
+  {
+    "callsign": "SBRJ_GND",
+    "name": "Solo Rio",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBRJ_TWR",
+    "name": "Torre Rio",
+    "freq": "118.700"
+  },
+  {
+    "callsign": "SBRP_GND",
+    "name": "Solo Ribeirao",
+    "freq": "121.600"
+  },
+  {
+    "callsign": "SBRP_TWR",
+    "name": "Torre Ribeirao",
+    "freq": "118.000"
+  },
+  {
+    "callsign": "SBSC_DEL",
+    "name": "Trafego Santa Cruz",
+    "freq": "132.200"
+  },
+  {
+    "callsign": "SBSC_GND",
+    "name": "Solo Santa Cruz",
+    "freq": "121.800"
+  },
+  {
+    "callsign": "SBSC_TWR",
+    "name": "Torre Santa Cruz",
+    "freq": "118.800"
+  },
+  {
+    "callsign": "SBSG_DEL",
+    "name": "Trafego Sao Goncalo",
+    "freq": "121.000"
+  },
+  {
+    "callsign": "SBSG_GND",
+    "name": "Solo Sao Goncalo",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBSG_TWR",
+    "name": "Torre Sao Goncalo",
+    "freq": "118.200"
+  },
+  {
+    "callsign": "SBSI_R_TWR",
+    "name": "Radio Sinop",
+    "freq": "130.175"
+  },
+  {
+    "callsign": "SBSJ_F_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "124.150"
+  },
+  {
+    "callsign": "SBSJ_GND",
+    "name": "Solo Sao Jose",
+    "freq": "121.950"
+  },
+  {
+    "callsign": "SBSJ_TWR",
+    "name": "Torre Sao Jose",
+    "freq": "118.500"
+  },
+  {
+    "callsign": "SBSL_TWR",
+    "name": "Torre Sao Luis",
+    "freq": "118.900"
+  },
+  {
+    "callsign": "SBSM_TWR",
+    "name": "Torre Santa Maria",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBSN_TWR",
+    "name": "Torre Santarem",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBSO_R_TWR",
+    "name": "Radio Sorriso",
+    "freq": "130.350"
+  },
+  {
+    "callsign": "SBSP_DEL",
+    "name": "Trafego Sao Paulo",
+    "freq": "120.600"
+  },
+  {
+    "callsign": "SBSP_F_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "133.850"
+  },
+  {
+    "callsign": "SBSP_GND",
+    "name": "Solo Sao Paulo",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBSP_H_TWR",
+    "name": "Controle Helicoptero",
+    "freq": "118.350"
+  },
+  {
+    "callsign": "SBSP_TWR",
+    "name": "Torre Sao Paulo",
+    "freq": "127.150"
+  },
+  {
+    "callsign": "SBSR_R_TWR",
+    "name": "Radio Rio Preto",
+    "freq": "130.850"
+  },
+  {
+    "callsign": "SBST_R_TWR",
+    "name": "Radio Santos",
+    "freq": "118.650"
+  },
+  {
+    "callsign": "SBSV_DEL",
+    "name": "Trafego Salvador",
+    "freq": "121.100"
+  },
+  {
+    "callsign": "SBSV_GND",
+    "name": "Solo Salvador",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBSV_TWR",
+    "name": "Torre Salvador",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBTA_GND",
+    "name": "Solo Taubate",
+    "freq": "121.700"
+  },
+  {
+    "callsign": "SBTA_TWR",
+    "name": "Torre Taubate",
+    "freq": "119.900"
+  },
+  {
+    "callsign": "SBTB_R_TWR",
+    "name": "Radio Trombetas",
+    "freq": "131.600"
+  },
+  {
+    "callsign": "SBTC_R_TWR",
+    "name": "Radio Comandatuba",
+    "freq": "130.250"
+  },
+  {
+    "callsign": "SBTD_R_TWR",
+    "name": "Radio Toledo",
+    "freq": "131.050"
+  },
+  {
+    "callsign": "SBTE_TWR",
+    "name": "Torre Teresina",
+    "freq": "118.800"
+  },
+  {
+    "callsign": "SBTF_R_TWR",
+    "name": "Radio Tefe",
+    "freq": "125.600"
+  },
+  {
+    "callsign": "SBTG_R_TWR",
+    "name": "Radio Tres Lagoas",
+    "freq": "130.250"
+  },
+  {
+    "callsign": "SBTS_R_TWR",
+    "name": "Radio Tirios",
+    "freq": "128.100"
+  },
+  {
+    "callsign": "SBTT_R_TWR",
+    "name": "Radio Tabatinga",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBTV_R_TWR",
+    "name": "Radio Terravista",
+    "freq": "131.400"
+  },
+  {
+    "callsign": "SBTV_RMP",
+    "name": "Patio Terravista",
+    "freq": "131.625"
+  },
+  {
+    "callsign": "SBUA_R_TWR",
+    "name": "Radio Gabriel",
+    "freq": "125.700"
+  },
+  {
+    "callsign": "SBUF_R_TWR",
+    "name": "Radio Paulo Afonso",
+    "freq": "125.850"
+  },
+  {
+    "callsign": "SBUG_R_TWR",
+    "name": "Radio Uruguaiana",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBUL_TWR",
+    "name": "Torre Uberlandia",
+    "freq": "118.800"
+  },
+  {
+    "callsign": "SBUR_TWR",
+    "name": "Torre Uberaba",
+    "freq": "118.500"
+  },
+  {
+    "callsign": "SBUY_R_TWR",
+    "name": "Radio Urucu",
+    "freq": "131.850"
+  },
+  {
+    "callsign": "SBVC_R_TWR",
+    "name": "Radio Conquista",
+    "freq": "130.850"
+  },
+  {
+    "callsign": "SBVG_R_TWR",
+    "name": "Radio Varginha",
+    "freq": "130.800"
+  },
+  {
+    "callsign": "SBVH_R_TWR",
+    "name": "Radio Vilhena",
+    "freq": "125.900"
+  },
+  {
+    "callsign": "SBVT_GND",
+    "name": "Solo Vitoria",
+    "freq": "121.950"
+  },
+  {
+    "callsign": "SBVT_TWR",
+    "name": "Torre Vitoria",
+    "freq": "118.100"
+  },
+  {
+    "callsign": "SBWA_APP",
+    "name": "Controle Amazonas",
+    "freq": "119.100"
+  },
+  {
+    "callsign": "SBWB_APP",
+    "name": "Controle Belem",
+    "freq": "119.050"
+  },
+  {
+    "callsign": "SBWE_APP",
+    "name": "Controle Macae",
+    "freq": "119.450"
+  },
+  {
+    "callsign": "SBWF_APP",
+    "name": "Controle Recife",
+    "freq": "120.400"
+  },
+  {
+    "callsign": "SBWG_APP",
+    "name": "Controle Campo Grande",
+    "freq": "119.350"
+  },
+  {
+    "callsign": "SBWH_APP",
+    "name": "Controle Belo Horizonte",
+    "freq": "129.100"
+  },
+  {
+    "callsign": "SBWI_APP",
+    "name": "Controle Foz",
+    "freq": "120.300"
+  },
+  {
+    "callsign": "SBWJ_APP",
+    "name": "Controle Rio",
+    "freq": "119.000"
+  },
+  {
+    "callsign": "SBWJ_E_APP",
+    "name": "Controle Rio",
+    "freq": "133.300"
+  },
+  {
+    "callsign": "SBWJ_N_APP",
+    "name": "Controle Rio",
+    "freq": "125.950"
+  },
+  {
+    "callsign": "SBWJ_NE_APP",
+    "name": "Controle Rio",
+    "freq": "120.550"
+  },
+  {
+    "callsign": "SBWJ_S_APP",
+    "name": "Controle Rio",
+    "freq": "126.200"
+  },
+  {
+    "callsign": "SBWK_APP",
+    "name": "Controle Porto Seguro",
+    "freq": "120.900"
+  },
+  {
+    "callsign": "SBWL_APP",
+    "name": "Controle Ilheus",
+    "freq": "120.100"
+  },
+  {
+    "callsign": "SBWM_APP",
+    "name": "Controle Santa Maria",
+    "freq": "119.350"
+  },
+  {
+    "callsign": "SBWN_APP",
+    "name": "Controle Manaus",
+    "freq": "119.250"
+  },
+  {
+    "callsign": "SBWP_APP",
+    "name": "Controle Palegre",
+    "freq": "129.600"
+  },
+  {
+    "callsign": "SBWQ_APP",
+    "name": "Controle Boa Vista",
+    "freq": "120.100"
+  },
+  {
+    "callsign": "SBWR_APP",
+    "name": "Controle Brasilia",
+    "freq": "119.200"
+  },
+  {
+    "callsign": "SBWS_APP",
+    "name": "Controle Sao Luis",
+    "freq": "119.100"
+  },
+  {
+    "callsign": "SBWT_APP",
+    "name": "Controle Curitiba",
+    "freq": "119.950"
+  },
+  {
+    "callsign": "SBWU_APP",
+    "name": "Controle Bauru",
+    "freq": "121.300"
+  },
+  {
+    "callsign": "SBWV_APP",
+    "name": "Controle Porto Velho",
+    "freq": "120.250"
+  },
+  {
+    "callsign": "SBWX_APP",
+    "name": "Controle Santarem",
+    "freq": "119.300"
+  },
+  {
+    "callsign": "SBWY_APP",
+    "name": "Controle Cuiaba",
+    "freq": "119.400"
+  },
+  {
+    "callsign": "SBWZ_APP",
+    "name": "Controle Fortaleza",
+    "freq": "133.000"
+  },
+  {
+    "callsign": "SBXA_APP",
+    "name": "Controle Aracaju",
+    "freq": "120.300"
+  },
+  {
+    "callsign": "SBXB_APP",
+    "name": "Controle Rio Branco",
+    "freq": "119.900"
+  },
+  {
+    "callsign": "SBXD_APP",
+    "name": "Controle Palmas",
+    "freq": "119.000"
+  },
+  {
+    "callsign": "SBXE_APP",
+    "name": "Controle Teresina",
+    "freq": "119.600"
+  },
+  {
+    "callsign": "SBXF_APP",
+    "name": "Controle Floripa",
+    "freq": "119.650"
+  },
+  {
+    "callsign": "SBXG_APP",
+    "name": "Controle Prudente",
+    "freq": "125.450"
+  },
+  {
+    "callsign": "SBXJ_APP",
+    "name": "Controle Maraba",
+    "freq": "119.200"
+  },
+  {
+    "callsign": "SBXK_APP",
+    "name": "Controle Macapa",
+    "freq": "119.000"
+  },
+  {
+    "callsign": "SBXM_APP",
+    "name": "Controle Maceio",
+    "freq": "119.250"
+  },
+  {
+    "callsign": "SBXN_APP",
+    "name": "Controle Anapolis",
+    "freq": "129.450"
+  },
+  {
+    "callsign": "SBXO_APP",
+    "name": "Controle Londrina",
+    "freq": "129.700"
+  },
+  {
+    "callsign": "SBXP_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "119.600"
+  },
+  {
+    "callsign": "SBXP_DEP",
+    "name": "Controle Sao Paulo",
+    "freq": "129.050"
+  },
+  {
+    "callsign": "SBXP_E_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "134.650"
+  },
+  {
+    "callsign": "SBXP_N_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "120.250"
+  },
+  {
+    "callsign": "SBXP_NL_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "120.925"
+  },
+  {
+    "callsign": "SBXP_NU_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "130.050"
+  },
+  {
+    "callsign": "SBXP_S_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "129.000"
+  },
+  {
+    "callsign": "SBXP_T1_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "134.900"
+  },
+  {
+    "callsign": "SBXP_T13_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "129.275"
+  },
+  {
+    "callsign": "SBXP_T2_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "122.750"
+  },
+  {
+    "callsign": "SBXP_T3_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "135.750"
+  },
+  {
+    "callsign": "SBXP_T4_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "119.800"
+  },
+  {
+    "callsign": "SBXP_T5_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "132.100"
+  },
+  {
+    "callsign": "SBXP_T6_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "120.850"
+  },
+  {
+    "callsign": "SBXP_T7_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "119.375"
+  },
+  {
+    "callsign": "SBXP_T8_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "120.450"
+  },
+  {
+    "callsign": "SBXP_V_APP",
+    "name": "Controle Sao Paulo",
+    "freq": "129.500"
+  },
+  {
+    "callsign": "SBXQ_APP",
+    "name": "Controle Academia",
+    "freq": "120.100"
+  },
+  {
+    "callsign": "SBXR_APP",
+    "name": "Controle Vitoria",
+    "freq": "119.850"
+  },
+  {
+    "callsign": "SBXS_APP",
+    "name": "Controle Salvador",
+    "freq": "119.350"
+  },
+  {
+    "callsign": "SBXT_APP",
+    "name": "Controle Natal",
+    "freq": "119.300"
+  },
+  {
+    "callsign": "SBXU_APP",
+    "name": "Controle Uberaba",
+    "freq": "120.800"
+  },
+  {
+    "callsign": "SBXW_APP",
+    "name": "Controle Uberlandia",
+    "freq": "122.850"
+  },
+  {
+    "callsign": "SBYS_GND",
+    "name": "Solo Academia",
+    "freq": "121.900"
+  },
+  {
+    "callsign": "SBYS_TWR",
+    "name": "Torre Academia",
+    "freq": "118.300"
+  },
+  {
+    "callsign": "SBZM_R_TWR",
+    "name": "Radio Zona da Mata",
+    "freq": "130.100"
+  },
+  {
+    "callsign": "SDAM_R_TWR",
+    "name": "Radio Amarais",
+    "freq": "118.125"
+  },
+  {
+    "callsign": "SDCO_GND",
+    "name": "Solo Sorocaba",
+    "freq": "121.800"
+  },
+  {
+    "callsign": "SDCO_TWR",
+    "name": "Torre Sorocaba",
+    "freq": "118.800"
+  },
+  {
+    "callsign": "SDSC_R_TWR",
+    "name": "Radio Sao Carlos",
+    "freq": "118.125"
+  },
+  {
+    "callsign": "SIMK_R_TWR",
+    "name": "Radio Franca",
+    "freq": "118.175"
+  },
+  {
+    "callsign": "SNCP_R_TWR",
+    "name": "Radio Correia Pinto",
+    "freq": "131.100"
+  },
+  {
+    "callsign": "SSGG_R_TWR",
+    "name": "Radio Guarapuava",
+    "freq": "131.700"
+  },
+  {
+    "callsign": "SSKW_R_TWR",
+    "name": "Radio Cacoal",
+    "freq": "131.100"
+  },
+  {
+    "callsign": "SSVL_R_TWR",
+    "name": "Radio Telemaco Borba",
+    "freq": "130.225"
+  },
+  {
+    "callsign": "SWGN_R_TWR",
+    "name": "Radio Araguaina",
+    "freq": "125.850"
+  },
+  {
+    "callsign": "SWUQ_APP",
+    "name": "Controle Surucucu",
+    "freq": "119.850"
+  }
+]

@@ -4,11 +4,14 @@ import {
   useMemo,
   useRef,
   useState,
+  useSyncExternalStore,
   type FormEvent,
   type InputHTMLAttributes,
+  type KeyboardEvent,
 } from "react";
 import Icon from "@/components/Icon";
 import { DatePicker, TimePicker } from "@/components/ui/date-time";
+import { searchAtcPositions } from "@/lib/atc-positions";
 import {
   ATC_RATINGS,
   emptyReport,
@@ -16,14 +19,21 @@ import {
   type AtcReport,
   type ReportErrors,
 } from "@/lib/atc-report";
-import {
-  COMMON_POSITIONS,
-  PORTAL_LINKS,
-  submitAtcReport,
-} from "@/lib/atc-report-delivery";
+import { PORTAL_LINKS, submitAtcReport } from "@/lib/atc-report-delivery";
 import { zonedNow } from "@/lib/date-time";
 import type { Dictionary } from "@/lib/i18n";
+import {
+  clearSavedIdentity,
+  getSavedIdentityServerSnapshot,
+  getSavedIdentitySnapshot,
+  hasIdentityData,
+  saveIdentity,
+  subscribeSavedIdentity,
+  type SavedIdentity,
+} from "@/lib/saved-identity";
 import styles from "./AtcReportForm.module.css";
+
+const RATING_EMOJIS = ["🤩", "😊", "😐", "😞"] as const;
 
 const REQUIRED_FIELDS: (keyof AtcReport)[] = [
   "cid",
@@ -36,6 +46,8 @@ const REQUIRED_FIELDS: (keyof AtcReport)[] = [
   "comments",
 ];
 
+type IdentityKey = keyof SavedIdentity;
+
 export default function AtcReportForm({
   lang,
   dict,
@@ -45,23 +57,127 @@ export default function AtcReportForm({
   dict: Dictionary["atcReport"];
   pickers: Dictionary["pickers"];
 }) {
-  const [data, setData] = useState<AtcReport>({ ...emptyReport });
+  const [rawData, setRawData] = useState<AtcReport>({ ...emptyReport });
+  const [identityTouched, setIdentityTouched] = useState<
+    Partial<Record<IdentityKey, boolean>>
+  >({});
   const [errors, setErrors] = useState<ReportErrors>({});
   const [review, setReview] = useState(false);
   const [sending, setSending] = useState(false);
   const [sendError, setSendError] = useState(false);
   const [receivedAt, setReceivedAt] = useState<string | null>(null);
+  const [positionOpen, setPositionOpen] = useState(false);
+  const [activeSuggestion, setActiveSuggestion] = useState(-1);
   const sendingRef = useRef(false);
   const panelRef = useRef<HTMLDivElement>(null);
+
+  const savedIdentity = useSyncExternalStore(
+    subscribeSavedIdentity,
+    getSavedIdentitySnapshot,
+    getSavedIdentityServerSnapshot,
+  );
+
+  const data: AtcReport = useMemo(
+    () => ({
+      ...rawData,
+      cid: identityTouched.cid ? rawData.cid : (savedIdentity?.cid ?? rawData.cid),
+      name: identityTouched.name
+        ? rawData.name
+        : (savedIdentity?.name ?? rawData.name),
+      email: identityTouched.email
+        ? rawData.email
+        : (savedIdentity?.email ?? rawData.email),
+    }),
+    [rawData, identityTouched, savedIdentity],
+  );
 
   const numberFormatter = useMemo(
     () => new Intl.NumberFormat(lang === "en" ? "en-US" : "pt-BR"),
     [lang],
   );
 
+  const positionSuggestions = useMemo(
+    () => searchAtcPositions(data.position, 8),
+    [data.position],
+  );
+
+  const showSuggestions =
+    positionOpen &&
+    positionSuggestions.length > 0 &&
+    !(
+      positionSuggestions.length === 1 &&
+      positionSuggestions[0].callsign === data.position.trim().toUpperCase()
+    );
+
   const update = (key: keyof AtcReport, value: string) => {
-    setData((current) => ({ ...current, [key]: value }));
+    if (key === "cid" || key === "name" || key === "email") {
+      setIdentityTouched((current) => ({ ...current, [key]: true }));
+    }
+    setRawData((current) => ({ ...current, [key]: value }));
     setErrors((current) => ({ ...current, [key]: undefined }));
+  };
+
+  const selectPosition = (callsign: string) => {
+    update("position", callsign);
+    setPositionOpen(false);
+    setActiveSuggestion(-1);
+  };
+
+  const handlePositionKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
+    if (!showSuggestions) return;
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      setActiveSuggestion((prev) =>
+        prev < positionSuggestions.length - 1 ? prev + 1 : 0,
+      );
+    } else if (event.key === "ArrowUp") {
+      event.preventDefault();
+      setActiveSuggestion((prev) =>
+        prev > 0 ? prev - 1 : positionSuggestions.length - 1,
+      );
+    } else if (event.key === "Enter" && activeSuggestion >= 0) {
+      event.preventDefault();
+      const chosen = positionSuggestions[activeSuggestion];
+      if (chosen) selectPosition(chosen.callsign);
+    } else if (event.key === "Escape") {
+      setPositionOpen(false);
+      setActiveSuggestion(-1);
+    }
+  };
+
+  const currentIdentity: SavedIdentity = {
+    cid: data.cid.trim(),
+    name: data.name.trim(),
+    email: data.email.trim(),
+  };
+
+  const identityMatchesSaved =
+    savedIdentity !== null &&
+    savedIdentity.cid === currentIdentity.cid &&
+    savedIdentity.name === currentIdentity.name &&
+    savedIdentity.email === currentIdentity.email;
+
+  const handleSaveIdentity = () => {
+    if (saveIdentity(currentIdentity)) {
+      setRawData((current) => ({
+        ...current,
+        cid: currentIdentity.cid,
+        name: currentIdentity.name,
+        email: currentIdentity.email,
+      }));
+      setIdentityTouched({});
+    }
+  };
+
+  const handleClearIdentity = () => {
+    setRawData((current) => ({
+      ...current,
+      cid: data.cid,
+      name: data.name,
+      email: data.email,
+    }));
+    setIdentityTouched({ cid: true, name: true, email: true });
+    clearSavedIdentity();
   };
 
   const focusPanel = () =>
@@ -69,7 +185,7 @@ export default function AtcReportForm({
 
   const fillNow = () => {
     const now = zonedNow("UTC");
-    setData((current) => ({
+    setRawData((current) => ({
       ...current,
       date: now.date,
       time: now.time,
@@ -88,7 +204,8 @@ export default function AtcReportForm({
       );
       return;
     }
-    setData(result.data);
+    setRawData(result.data);
+    setIdentityTouched({ cid: true, name: true, email: true });
     setReview(true);
     focusPanel();
   };
@@ -202,7 +319,9 @@ export default function AtcReportForm({
               </div>
               <div>
                 <dt>{dict.summary.rating}</dt>
-                <dd>{dict.ratings[ratingIndex]}</dd>
+                <dd>
+                  {dict.ratings[ratingIndex]} {RATING_EMOJIS[ratingIndex]}
+                </dd>
               </div>
               <div>
                 <dt>{dict.summary.sentAtUtc}</dt>
@@ -220,7 +339,8 @@ export default function AtcReportForm({
                 type="button"
                 className="button"
                 onClick={() => {
-                  setData({ ...emptyReport });
+                  setRawData({ ...emptyReport });
+                  setIdentityTouched({});
                   setErrors({});
                   setReview(false);
                   setReceivedAt(null);
@@ -251,7 +371,10 @@ export default function AtcReportForm({
                 [dict.review.email, data.email],
                 [dict.review.atcPosition, data.position],
                 [dict.review.utcDateTime, observed],
-                [dict.review.rating, dict.ratings[ratingIndex]],
+                [
+                  dict.review.rating,
+                  `${dict.ratings[ratingIndex]} ${RATING_EMOJIS[ratingIndex]}`,
+                ],
                 [
                   dict.review.controller,
                   data.controllerName || dict.review.notProvided,
@@ -352,6 +475,41 @@ export default function AtcReportForm({
                   })}
                 </div>
               </div>
+
+              <div className={styles.identityBar}>
+                <div className={styles.identityRow}>
+                  {identityMatchesSaved ? (
+                    <span className={styles.identitySavedBadge} role="status">
+                      <Icon name="check" size={15} />
+                      {dict.form.identitySavedLabel}
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      className={styles.identityButton}
+                      disabled={!hasIdentityData(currentIdentity)}
+                      onClick={handleSaveIdentity}
+                    >
+                      <Icon name="bookmark" size={15} />
+                      {savedIdentity
+                        ? dict.form.updateIdentityButton
+                        : dict.form.saveIdentityButton}
+                    </button>
+                  )}
+                  {savedIdentity && (
+                    <button
+                      type="button"
+                      className={styles.identityClearButton}
+                      onClick={handleClearIdentity}
+                    >
+                      {dict.form.clearIdentityButton}
+                    </button>
+                  )}
+                </div>
+                <p className={styles.identityHint}>
+                  {dict.form.identityPrivacyHint}
+                </p>
+              </div>
             </fieldset>
 
             <fieldset className={styles.section}>
@@ -360,28 +518,94 @@ export default function AtcReportForm({
                 {dict.form.section2Title}
               </legend>
               <p className={styles.sectionHint}>{dict.form.section2Hint}</p>
-              {field("position", dict.form.positionLabel, {
-                maxLength: 40,
-                autoComplete: "off",
-                placeholder: "SBSP_TWR",
-                className: styles.callsign,
-              })}
-              <div
-                className={styles.chips}
-                aria-label={dict.form.commonPositionsAria}
-              >
-                {COMMON_POSITIONS.map((position) => (
-                  <button
-                    type="button"
-                    key={position}
-                    aria-pressed={data.position.toUpperCase() === position}
-                    onClick={() => update("position", position)}
+
+              <div className={`${styles.field} ${styles.positionField}`}>
+                <label htmlFor="report-position">
+                  {dict.form.positionLabel}{" "}
+                  <span aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="report-position"
+                  name="position"
+                  type="text"
+                  role="combobox"
+                  aria-autocomplete="list"
+                  aria-expanded={showSuggestions}
+                  aria-controls={
+                    showSuggestions ? "position-suggestions" : undefined
+                  }
+                  aria-activedescendant={
+                    showSuggestions && activeSuggestion >= 0
+                      ? `position-option-${activeSuggestion}`
+                      : undefined
+                  }
+                  maxLength={40}
+                  autoComplete="off"
+                  placeholder="SBSP_TWR"
+                  className={styles.callsign}
+                  required
+                  value={data.position}
+                  onFocus={() => setPositionOpen(true)}
+                  onBlur={() => {
+                    setPositionOpen(false);
+                    setActiveSuggestion(-1);
+                  }}
+                  onChange={(event) => {
+                    update("position", event.target.value);
+                    setPositionOpen(true);
+                    setActiveSuggestion(-1);
+                  }}
+                  onKeyDown={handlePositionKeyDown}
+                  aria-invalid={Boolean(errors.position)}
+                  aria-describedby={
+                    errors.position ? "error-position" : undefined
+                  }
+                />
+                {showSuggestions && (
+                  <ul
+                    id="position-suggestions"
+                    role="listbox"
+                    aria-label={dict.form.positionSuggestionsAria}
+                    className={styles.positionDropdown}
                   >
-                    {position}
-                  </button>
-                ))}
+                    {positionSuggestions.map((pos, index) => (
+                      <li
+                        key={pos.callsign}
+                        id={`position-option-${index}`}
+                        role="option"
+                        aria-selected={index === activeSuggestion}
+                        className={
+                          index === activeSuggestion
+                            ? `${styles.positionOption} ${styles.positionOptionActive}`
+                            : styles.positionOption
+                        }
+                        onMouseDown={(event) => {
+                          event.preventDefault();
+                          selectPosition(pos.callsign);
+                        }}
+                        onMouseEnter={() => setActiveSuggestion(index)}
+                      >
+                        <span className={styles.positionOptionMain}>
+                          <strong className={styles.positionCallsign}>
+                            {pos.callsign}
+                          </strong>
+                          <span className={styles.positionName}>{pos.name}</span>
+                        </span>
+                        {pos.freq && (
+                          <span className={styles.positionFreq}>{pos.freq}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {errors.position && (
+                  <p id="error-position" className={styles.error}>
+                    {errors.position}
+                  </p>
+                )}
               </div>
-              <div className={styles.fields}>
+
+              <div className={`${styles.fields} ${styles.controllerFields}`}>
                 {field(
                   "controllerName",
                   dict.form.controllerNameLabel,
@@ -395,6 +619,7 @@ export default function AtcReportForm({
                   true,
                 )}
               </div>
+
               <div className={styles.timeBlock}>
                 <div className={styles.timeHeader}>
                   <span>
@@ -542,10 +767,17 @@ export default function AtcReportForm({
           </div>
           <div className={styles.stripDetail}>
             <span>{dict.sidebar.rating}</span>
-            <strong>
-              {ratingIndex >= 0
-                ? dict.ratings[ratingIndex]
-                : dict.sidebar.notSelected}
+            <strong className={styles.ratingValue}>
+              {ratingIndex >= 0 ? (
+                <>
+                  <span>{dict.ratings[ratingIndex]}</span>
+                  <span className={styles.ratingEmoji} aria-hidden="true">
+                    {RATING_EMOJIS[ratingIndex]}
+                  </span>
+                </>
+              ) : (
+                dict.sidebar.notSelected
+              )}
             </strong>
           </div>
           <div className={styles.progressText}>

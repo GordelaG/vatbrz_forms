@@ -38,7 +38,7 @@
     "titles": {
       "sent": "Report sent",
       "review": "Review your report",
-      "details": "Tell us about your flight"
+      "details": "Tell us about your experience"
     },
     "steps": {
       "sent": "Sent",
@@ -93,10 +93,15 @@
       "namePlaceholder": "First and last name",
       "emailLabel": "Your email",
       "emailPlaceholder": "you@example.com",
+      "saveIdentityButton": "Save details for next report",
+      "updateIdentityButton": "Update saved details",
+      "identitySavedLabel": "Details saved in this browser",
+      "clearIdentityButton": "Clear",
+      "identityPrivacyHint": "Saved only in your browser. No data is stored on our servers.",
       "section2Title": "The ATC service",
       "section2Hint": "Enter the position you want to rate and when the service took place.",
       "positionLabel": "Control position",
-      "commonPositionsAria": "Common positions",
+      "positionSuggestionsAria": "ATC position suggestions",
       "controllerNameLabel": "Controller name",
       "controllerCidLabel": "Controller CID",
       "timeReference": "Time reference: UTC / Zulu",
@@ -128,7 +133,7 @@
         "Describe the facts clearly and respectfully.",
         "Share positive experiences too."
       ],
-      "privacyNote": "Your report is intended for the ATC training team. Your details are not saved in this browser when you leave the page.",
+      "privacyNote": "Your report is intended for the ATC training team. Your identification is only kept in this browser if you choose to save it.",
       "contactLink": "Need to contact the team?"
     },
     "errors": {
