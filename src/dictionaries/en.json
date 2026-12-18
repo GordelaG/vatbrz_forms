@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "title": "VATSIM Brazil — ATC Feedback",
+    "description": "Official ATC feedback and report form for VATBRZ, the Brazilian Division of VATSIM.",
+    "ogAlt": "VATSIM Brazil — ATC Feedback (VATBRZ)",
+    "notFoundTitle": "404 · Off course | VATSIM Brazil",
+    "notFoundDescription": "This page could not be found."
+  },
+  "hero": {
+    "logoAlt": "VATSIM Brazil (VATBRZ)",
+    "eyebrow": "OFFICIAL FORMS · VATSIM BRAZIL",
+    "titlePrefix": "Rate an ATC",
+    "titleEmphasis": "service.",
+    "description": "Log positive feedback or report what could improve. Reports go directly to the VATBRZ training team."
+  },
+  "nav": {
+    "switchLanguageLabel": "PT",
+    "switchLanguageAria": "Mudar para português"
+  },
+  "footer": {
+    "division": "VATBRZ · Brazilian Division of VATSIM.",
+    "disclaimer": "Exclusively for flight simulation. Not for real-world navigation."
+  },
+  "rootRedirect": {
+    "eyebrow": "VATBRZ · VATSIM BRAZIL",
+    "title": "Choose your language",
+    "description": "Redirecting automatically based on your location. You can also select a language below.",
+    "languageLabel": "English"
+  },
+  "notFound": {
+    "eyebrow": "404 · VATBRZ",
+    "title": "Off course.",
+    "description": "This page could not be found.",
+    "homeLabel": "Go to form (EN)"
+  },
+  "atcReport": {
+    "eyebrow": "ATC FEEDBACK",
+    "titles": {
+      "sent": "Report sent",
+      "review": "Review your report",
+      "details": "Tell us about your flight"
+    },
+    "steps": {
+      "sent": "Sent",
+      "review": "Review",
+      "details": "Details"
+    },
+    "optional": "(optional)",
+    "ratings": [
+      "Excellent",
+      "Good",
+      "Fair",
+      "Poor"
+    ],
+    "summary": {
+      "aria": "Submission summary",
+      "notice": "Your feedback was sent directly to the official VATBRZ ATC feedback form. Thank you for helping improve ATC training.",
+      "ratedPosition": "Rated position",
+      "rating": "Rating",
+      "sentAtUtc": "Sent at UTC",
+      "createAnother": "Create another report",
+      "visitPortal": "Visit VATSIM Brazil website"
+    },
+    "review": {
+      "aria": "Report review",
+      "intro": "Check the position, time and your contact details before sending.",
+      "yourName": "Your name",
+      "vatsimCid": "VATSIM CID",
+      "email": "Email",
+      "atcPosition": "ATC position",
+      "utcDateTime": "UTC date and time",
+      "rating": "Rating",
+      "controller": "Controller",
+      "controllerCid": "Controller CID",
+      "notProvided": "Not provided",
+      "notProvidedCid": "Not provided",
+      "yourComments": "Your comments",
+      "submissionNotice": "Sending submits these details directly from your browser to the official VATBRZ ATC feedback form, hosted on Google Forms.",
+      "sendError": "The submission could not be completed. Your details are still here. Check your connection and, if unsure, confirm with the team before sending again.",
+      "contactTeam": "Contact the team",
+      "sendingStatus": "Sending your report. Please wait until it finishes before leaving this page.",
+      "editDetails": "Edit details",
+      "sending": "Sending…",
+      "submit": "Send ATC report"
+    },
+    "form": {
+      "requiredNote": "Fields marked * are required.",
+      "errorSummary": "Check the highlighted fields to continue.",
+      "section1Title": "Your details",
+      "section1Hint": "Details of the member providing feedback.",
+      "cidLabel": "Your VATSIM CID",
+      "nameLabel": "Your name",
+      "namePlaceholder": "First and last name",
+      "emailLabel": "Your email",
+      "emailPlaceholder": "you@example.com",
+      "section2Title": "The ATC service",
+      "section2Hint": "Enter the position you want to rate and when the service took place.",
+      "positionLabel": "Control position",
+      "commonPositionsAria": "Common positions",
+      "controllerNameLabel": "Controller name",
+      "controllerCidLabel": "Controller CID",
+      "timeReference": "Time reference: UTC / Zulu",
+      "useCurrentDateTime": "Use current date and time",
+      "dateLabel": "Observation date (UTC)",
+      "timeLabel": "Observation time (UTC)",
+      "utcHint": "Brasília + 3 hours = UTC. After 23:59, advance the date as well.",
+      "section3Title": "Your feedback",
+      "section3Hint": "How would you rate the service?",
+      "commentsLabel": "Describe your experience",
+      "commentsHint": "Describe the context, what went well and what could improve. Include your flight callsign if it helps identify the service.",
+      "commentsPlaceholder": "During the approach...",
+      "footerHint": "You can review all the details in the next step.",
+      "reviewButton": "Review report"
+    },
+    "sidebar": {
+      "sent": "SENT",
+      "draft": "DRAFT",
+      "positionLabel": "POSITION UNDER REVIEW",
+      "observation": "OBSERVATION",
+      "rating": "RATING",
+      "notSelected": "Not selected",
+      "completion": "Completion",
+      "progressAria": "Required fields completed",
+      "guidanceEyebrow": "A USEFUL REPORT",
+      "guidanceTitle": "What to include",
+      "guidanceItems": [
+        "Check the position and time carefully.",
+        "Describe the facts clearly and respectfully.",
+        "Share positive experiences too."
+      ],
+      "privacyNote": "Your report is intended for the ATC training team. Your details are not saved in this browser when you leave the page.",
+      "contactLink": "Need to contact the team?"
+    },
+    "errors": {
+      "cid": "Enter a CID between 800000 and 3000000, as required by the official form.",
+      "name": "Enter your name (2 to 120 characters).",
+      "email": "Enter a valid email address.",
+      "controllerName": "Use up to 120 characters.",
+      "controllerCid": "The official form accepts CIDs between 800000 and 2100000 in this field.",
+      "position": "Use the position callsign, such as SBSP_TWR or SBGR_APP.",
+      "date": "Select a valid date.",
+      "time": "Enter the UTC time (00:00 to 23:59).",
+      "rating": "Select a rating.",
+      "comments": "Describe your experience in 3 to 5000 characters."
+    }
+  },
+  "pickers": {
+    "date": {
+      "eyebrow": "SELECT A DATE",
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "clear": "Clear",
+      "today": "Today",
+      "placeholder": "Select a date"
+    },
+    "time": {
+      "eyebrow": "SELECT A TIME",
+      "hoursHeading": "HOURS",
+      "minutesHeading": "MINUTES",
+      "hoursAria": "Hours",
+      "minutesAria": "Minutes",
+      "clear": "Clear",
+      "now": "Now",
+      "apply": "Apply time"
+    }
+  }
+}

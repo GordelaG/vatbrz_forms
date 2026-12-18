@@ -1,0 +1,326 @@
+.field {
+  min-width: 0;
+}
+.field > label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 7px;
+  color: var(--fg);
+}
+.field > label span {
+  font-weight: 400;
+  color: var(--sub);
+}
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--fg);
+  text-align: left;
+  font-family: var(--font-body), "Ubuntu Sans", system-ui, sans-serif;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+.trigger svg {
+  color: var(--sub);
+}
+.trigger[aria-expanded="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.trigger[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+.trigger:disabled {
+  cursor: not-allowed;
+}
+.placeholder,
+.description {
+  color: var(--sub);
+}
+.description {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+.error {
+  color: var(--danger);
+  font-size: 12px;
+  margin-top: 7px;
+}
+.popover {
+  position: fixed;
+  z-index: 1000;
+  padding: 20px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--fg);
+  box-shadow: var(--shadow-popover);
+  overflow: auto;
+  overscroll-behavior: contain;
+  font-family: var(--font-body), "Ubuntu Sans", system-ui, sans-serif;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.eyebrow {
+  display: block;
+  font: 600 10px var(--font-mono);
+  letter-spacing: 0.09em;
+  color: var(--hl);
+  margin-bottom: 6px;
+}
+.month {
+  margin: 0;
+  font-family: var(--font-body), "Ubuntu Sans", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: capitalize;
+  letter-spacing: -0.025em;
+}
+.monthNav {
+  display: flex;
+  gap: 4px;
+}
+.monthNav button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--fg);
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+}
+.monthNav button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+.previous {
+  transform: rotate(180deg);
+}
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+}
+.weekday {
+  color: var(--sub);
+  text-align: center;
+  padding-bottom: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.day {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 36px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font: 600 12px var(--font-mono);
+  color: var(--fg);
+  background: transparent;
+  margin-bottom: 3px;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+.day[aria-current="date"] {
+  border-color: var(--hl);
+  color: var(--hl);
+}
+.day.otherMonth {
+  color: var(--sub);
+  opacity: 0.6;
+}
+.day.selected {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+  opacity: 1;
+}
+.day:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding-top: 12px;
+  gap: 12px;
+}
+.quietButton,
+.todayButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  padding: 5px 10px;
+  min-height: 34px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body), "Ubuntu Sans", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  background: none;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+.quietButton {
+  color: var(--sub);
+}
+.todayButton {
+  color: var(--accent);
+}
+.timePreview {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  font: 700 28px var(--font-mono);
+  letter-spacing: -0.04em;
+}
+.timePreview span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--sub);
+}
+.formatBadge {
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: 600 10px var(--font-mono);
+  color: var(--sub);
+  flex-shrink: 0;
+}
+.timeColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.columnLabel {
+  display: block;
+  margin-bottom: 9px;
+  text-align: center;
+  color: var(--sub);
+  font: 600 10px var(--font-mono);
+  letter-spacing: 0.07em;
+}
+.timeList {
+  height: 180px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  padding: 5px;
+  background: var(--surface-subtle);
+  position: relative;
+}
+.timeOption {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  border-radius: var(--radius-sm);
+  margin: 2px 0;
+  color: var(--sub);
+  font: 600 14px var(--font-mono);
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+.timeOption svg {
+  position: absolute;
+  right: 8px;
+}
+.timeOption[aria-selected="true"] {
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+}
+.applyButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px;
+  margin-top: 12px;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: var(--font-body), "Ubuntu Sans", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    box-shadow 140ms ease,
+    transform 140ms ease;
+}
+.applyButton:active {
+  transform: scale(0.98);
+}
+@media (hover: hover) and (pointer: fine) {
+  .day:not(:disabled):not(.selected):hover,
+  .timeOption:not([aria-selected="true"]):hover,
+  .monthNav button:not(:disabled):hover,
+  .quietButton:hover,
+  .todayButton:hover {
+    background: var(--chip);
+    color: var(--accent);
+  }
+  .monthNav button:not(:disabled):hover,
+  .trigger:not(:disabled):hover {
+    border-color: var(--accent);
+  }
+  .applyButton:hover {
+    background: var(--accent-hover);
+    box-shadow: var(--shadow-button);
+    transform: translateY(-1px);
+  }
+}
+@media (max-width: 380px) {
+  .popover {
+    padding: 16px;
+  }
+  .month {
+    font-size: 14px;
+  }
+}

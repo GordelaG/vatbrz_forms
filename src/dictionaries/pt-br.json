@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "title": "VATSIM Brasil — Feedback ATC",
+    "description": "Formulário oficial de reporte e feedback ATC da VATBRZ, a divisão brasileira da VATSIM.",
+    "ogAlt": "VATSIM Brasil — Feedback ATC (VATBRZ)",
+    "notFoundTitle": "404 · Fora da rota | VATSIM Brasil",
+    "notFoundDescription": "Esta página não foi encontrada."
+  },
+  "hero": {
+    "logoAlt": "VATSIM Brasil (VATBRZ)",
+    "eyebrow": "FORMULÁRIOS OFICIAIS · VATSIM BRASIL",
+    "titlePrefix": "Avalie um atendimento",
+    "titleEmphasis": "ATC.",
+    "description": "Registre um elogio ou aponte o que pode melhorar. Os relatos vão diretamente para a equipe de instrução da VATBRZ."
+  },
+  "nav": {
+    "switchLanguageLabel": "EN",
+    "switchLanguageAria": "Switch to English"
+  },
+  "footer": {
+    "division": "VATBRZ · Divisão Brasileira da VATSIM.",
+    "disclaimer": "Destinado exclusivamente à simulação de voo. Não utilizar para navegação aérea real."
+  },
+  "rootRedirect": {
+    "eyebrow": "VATBRZ · VATSIM BRASIL",
+    "title": "Escolha seu idioma",
+    "description": "Redirecionando automaticamente conforme sua localização. Se preferir, escolha um idioma abaixo.",
+    "languageLabel": "Português (Brasil)"
+  },
+  "notFound": {
+    "eyebrow": "404 · VATBRZ",
+    "title": "Fora da rota.",
+    "description": "Esta página não foi encontrada.",
+    "homeLabel": "Ir para o formulário (PT-BR)"
+  },
+  "atcReport": {
+    "eyebrow": "FEEDBACK ATC",
+    "titles": {
+      "sent": "Reporte enviado",
+      "review": "Confira seu reporte",
+      "details": "Conte como foi seu voo"
+    },
+    "steps": {
+      "sent": "Enviado",
+      "review": "Revisão",
+      "details": "Preenchimento"
+    },
+    "optional": "(opcional)",
+    "ratings": [
+      "Excelente",
+      "Bom",
+      "Regular",
+      "Ruim"
+    ],
+    "summary": {
+      "aria": "Resumo do envio",
+      "notice": "Seu feedback foi enviado diretamente ao formulário oficial de feedback ATC da VATBRZ. Obrigado por contribuir com o treinamento ATC.",
+      "ratedPosition": "Posição avaliada",
+      "rating": "Avaliação",
+      "sentAtUtc": "Enviado em UTC",
+      "createAnother": "Criar outro reporte",
+      "visitPortal": "Visitar site VATSIM Brasil"
+    },
+    "review": {
+      "aria": "Revisão do reporte",
+      "intro": "Verifique a posição, o horário e seus dados de contato antes do envio.",
+      "yourName": "Seu nome",
+      "vatsimCid": "CID VATSIM",
+      "email": "E-mail",
+      "atcPosition": "Posição ATC",
+      "utcDateTime": "Data e hora UTC",
+      "rating": "Avaliação",
+      "controller": "Controlador",
+      "controllerCid": "CID do controlador",
+      "notProvided": "Não informado",
+      "notProvidedCid": "Não informada",
+      "yourComments": "Seu relato",
+      "submissionNotice": "Ao enviar, seu navegador encaminhará estas informações diretamente ao formulário oficial de feedback ATC da VATBRZ, hospedado no Google Forms.",
+      "sendError": "Não foi possível concluir o envio. Seus dados continuam aqui. Verifique sua conexão e, se estiver em dúvida, confirme com a equipe antes de reenviar.",
+      "contactTeam": "Falar com a equipe",
+      "sendingStatus": "Enviando seu reporte. Aguarde a conclusão antes de sair desta página.",
+      "editDetails": "Editar informações",
+      "sending": "Enviando…",
+      "submit": "Enviar reporte ATC"
+    },
+    "form": {
+      "requiredNote": "Campos com * são obrigatórios.",
+      "errorSummary": "Confira os campos destacados para continuar.",
+      "section1Title": "Sua identificação",
+      "section1Hint": "Dados do membro que está enviando a avaliação.",
+      "cidLabel": "Sua CID VATSIM",
+      "nameLabel": "Seu nome",
+      "namePlaceholder": "Nome e sobrenome",
+      "emailLabel": "Seu e-mail",
+      "emailPlaceholder": "voce@exemplo.com",
+      "section2Title": "O atendimento ATC",
+      "section2Hint": "Informe a posição que você deseja avaliar e quando ocorreu o atendimento.",
+      "positionLabel": "Posição de controle",
+      "commonPositionsAria": "Posições frequentes",
+      "controllerNameLabel": "Nome do controlador",
+      "controllerCidLabel": "CID do controlador",
+      "timeReference": "Referência de horário: UTC / Zulu",
+      "useCurrentDateTime": "Usar data e hora atuais",
+      "dateLabel": "Data da observação (UTC)",
+      "timeLabel": "Hora da observação (UTC)",
+      "utcHint": "Brasília + 3 horas = UTC. Ao passar de 23:59, avance também a data.",
+      "section3Title": "Sua avaliação",
+      "section3Hint": "Como você avalia o serviço recebido?",
+      "commentsLabel": "Conte sua experiência",
+      "commentsHint": "Descreva o contexto, os pontos positivos e o que poderia melhorar. Inclua seu indicativo de voo se ajudar a identificar o atendimento.",
+      "commentsPlaceholder": "Durante a aproximação...",
+      "footerHint": "Você poderá conferir todas as informações na próxima etapa.",
+      "reviewButton": "Revisar reporte"
+    },
+    "sidebar": {
+      "sent": "ENVIADO",
+      "draft": "RASCUNHO",
+      "positionLabel": "POSIÇÃO AVALIADA",
+      "observation": "OBSERVAÇÃO",
+      "rating": "AVALIAÇÃO",
+      "notSelected": "A selecionar",
+      "completion": "Preenchimento",
+      "progressAria": "Campos obrigatórios preenchidos",
+      "guidanceEyebrow": "UM BOM REPORTE",
+      "guidanceTitle": "O que incluir no reporte",
+      "guidanceItems": [
+        "Identifique a posição e o horário com atenção.",
+        "Relate os fatos com clareza e respeito.",
+        "Reconheça também as boas experiências."
+      ],
+      "privacyNote": "Seu relato será destinado à equipe responsável pelo treinamento ATC. Seus dados não ficam salvos neste navegador ao sair da página.",
+      "contactLink": "Precisa falar com a equipe?"
+    },
+    "errors": {
+      "cid": "Informe uma CID entre 800000 e 3000000, conforme o formulário oficial.",
+      "name": "Informe seu nome (2 a 120 caracteres).",
+      "email": "Informe um e-mail válido.",
+      "controllerName": "Use até 120 caracteres.",
+      "controllerCid": "O formulário oficial aceita CIDs entre 800000 e 2100000 neste campo.",
+      "position": "Use o indicativo da posição, como SBSP_TWR ou SBGR_APP.",
+      "date": "Selecione uma data válida.",
+      "time": "Informe a hora UTC (00:00 a 23:59).",
+      "rating": "Selecione uma avaliação.",
+      "comments": "Descreva sua experiência em 3 a 5000 caracteres."
+    }
+  },
+  "pickers": {
+    "date": {
+      "eyebrow": "SELECIONE A DATA",
+      "previousMonth": "Mês anterior",
+      "nextMonth": "Próximo mês",
+      "clear": "Limpar",
+      "today": "Hoje",
+      "placeholder": "Selecione a data"
+    },
+    "time": {
+      "eyebrow": "SELECIONE O HORÁRIO",
+      "hoursHeading": "HORAS",
+      "minutesHeading": "MINUTOS",
+      "hoursAria": "Horas",
+      "minutesAria": "Minutos",
+      "clear": "Limpar",
+      "now": "Agora",
+      "apply": "Aplicar horário"
+    }
+  }
+}
