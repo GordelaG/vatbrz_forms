@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import AtcReportForm from "@/components/AtcReportForm";
 import FlightBackdrop from "@/components/FlightBackdrop";
 import Icon from "@/components/Icon";
@@ -21,15 +20,16 @@ export default async function FormsHomePage({
     <div className="page-shell">
       <FlightBackdrop />
 
-      <Link
-        href={`/${otherLang}/`}
+      <a
+        href={assetPath(`/${otherLang}/`)}
+        hrefLang={otherLang === "pt-br" ? "pt-BR" : "en"}
         className="lang-toggle"
         aria-label={dict.nav.switchLanguageAria}
         title={dict.nav.switchLanguageAria}
       >
         <Icon name="globe" size={16} />
         <span>{dict.nav.switchLanguageLabel}</span>
-      </Link>
+      </a>
 
       <main id="main-content" className="forms-main">
         <Image

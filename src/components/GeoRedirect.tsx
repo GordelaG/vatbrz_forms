@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
 import { assetPath } from "@/lib/base-path";
 import { detectVisitorLang } from "@/lib/geo-locale";
@@ -57,12 +56,15 @@ export default function GeoRedirect({
       <h1 className="redirect-title">{title}</h1>
       <p className="hero-description">{description}</p>
       <div className="redirect-actions">
-        <Link className="redirect-btn redirect-btn--primary" href="/pt-br/">
+        <a
+          className="redirect-btn redirect-btn--primary"
+          href={assetPath("/pt-br/")}
+        >
           {ptLabel}
-        </Link>
-        <Link className="redirect-btn" href="/en/">
+        </a>
+        <a className="redirect-btn" href={assetPath("/en/")}>
           {enLabel}
-        </Link>
+        </a>
       </div>
     </div>
   );
