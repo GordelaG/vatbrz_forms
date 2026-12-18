@@ -2,6 +2,7 @@ import formsConfig from "../../forms.config.json";
 import type { AtcReport } from "./atc-report";
 
 export const ATC_REPORT_ENDPOINT = formsConfig.atcReport.endpoint;
+export const ATC_REPORT_PAGE_HISTORY = formsConfig.atcReport.pageHistory;
 export const COMMON_POSITIONS = formsConfig.atcReport.commonPositions;
 export const PORTAL_LINKS = formsConfig.links;
 
@@ -11,6 +12,8 @@ export function toGoogleForm(data: AtcReport) {
   const [year, month, day] = data.date.split("-");
   const [hour, minute] = data.time.split(":");
   return new URLSearchParams({
+    fvv: "1",
+    pageHistory: ATC_REPORT_PAGE_HISTORY,
     [entries.cid]: data.cid,
     [entries.name]: data.name,
     [entries.email]: data.email,

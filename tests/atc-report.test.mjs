@@ -114,6 +114,8 @@ test("maps every field to the authorised form, including UTC components", () => 
   assert.deepEqual(
     Object.fromEntries(toGoogleForm({ ...sample, position: "SBGR_APP" })),
     {
+      fvv: "1",
+      pageHistory: "0,1",
       "entry.1781118946": "1234567",
       "entry.420586714": sample.name,
       "entry.1326481568": sample.email,
@@ -148,6 +150,8 @@ test("submits once directly to Google Forms in no-cors mode and never retries on
   assert.equal(calls[0].options.method, "POST");
   assert.equal(calls[0].options.mode, "no-cors");
   assert.equal(calls[0].options.cache, "no-store");
+  assert.equal(calls[0].options.body.get("fvv"), "1");
+  assert.equal(calls[0].options.body.get("pageHistory"), "0,1");
   assert.equal(calls[0].options.body.get("entry.641875680"), "SBGR_APP");
   assert.equal(Number.isNaN(Date.parse(receipt.sentAt)), false);
 
